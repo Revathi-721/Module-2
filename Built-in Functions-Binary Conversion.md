@@ -15,5 +15,7 @@ b=bin(p)
 print(b)
 ~~~
 ## Output
-0b10000
+<img width="420" height="241" alt="Screenshot 2026-12-10 100203" src="https://github.com/user-attachments/assets/9911e904-45e1-43be-9eeb-a106fdfcbc27" />
+
 ## Result
+Thus the program executed successfully
